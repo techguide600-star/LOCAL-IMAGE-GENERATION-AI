@@ -1,0 +1,32 @@
+# Build & Packaging Artifacts
+build/
+dist/
+Output/
+release/
+*.exe
+*.bin
+*.msi
+
+# Python Caches & Virtualenvs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local User Data, Logs & Databases
+data/
+UserData/
+*.log
+*.err
+*.db
+*.sqlite*
+
+# Large AI Model Weights (stored locally / distributed separately)
+*.gguf
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.aria2
